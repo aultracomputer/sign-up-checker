@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Password Strength Checker</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+  <div class="container">
+    <h2>Sign-Up</h2>
+
+    <input type="text" id="name" placeholder="Your name...">
+    <p class="error" id="nameError"></p>
+
+    <input type="email" id="email" placeholder="Your e-mail...">
+    <p class="error" id="emailError"></p>
+
+    <input type="password" id="passwordInput" placeholder="Create a password">
+    <div id="strengthBar"></div>
+    <p id="message"></p>
+
+    <input type="password" id="confirmPassword" placeholder="Confirm password">
+    <p class="error" id="confirmError"></p>
+
+    <button id="submitBtn">Create account</button>
+    <p id="finalMessage"></p>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
